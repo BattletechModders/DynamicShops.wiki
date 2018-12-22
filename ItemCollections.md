@@ -42,8 +42,8 @@ Must be empty. And no more than one empty line, or we get parser error
 
 Reference is a way to link other list and randomize its content. How it Work, for example
 ```
-itemCollection_faction_Liao,,,
-itemCollection_Weapons_Liao_uncommon,Reference,5,1
+itemCollection_SLDF,,,
+itemCollection_Upgrades_SLDF,Reference,5,1
 ```
-this mean - "take 5 random items from itemCollection_Weapons_Liao_uncommon" and put it in result list. Chance of item will be selected defined by it Weight attribute. For example from ItemCollection at start of article Gear_HeatSink_Generic_Double have rarity 1 so it have twice less chance to appear then Gear_TargetingTrackingSystem_Hartford_S2000 with rarity 2 or five time less then Gear_Actuator_Coventry_Alpha with rarity 5
+this mean - "take 5 random items from itemCollection_Weapons_Liao_uncommon" and put it in result list. Chance of item will be selected defined by it Weight attribute. For example according ItemCollection at start of article Gear_HeatSink_Generic_Double have rarity 1 so it have twice less chance to appear then Gear_TargetingTrackingSystem_Hartford_S2000 with rarity 2 or five time less then Gear_Actuator_Coventry_Alpha with rarity 5
 
